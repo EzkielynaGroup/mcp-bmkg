@@ -1,7 +1,7 @@
 # mcp-bmkg
 
 <!-- ezk:badges -->
-[![npm](https://img.shields.io/npm/v/mcp-bmkg?color=c2410c)](https://www.npmjs.com/package/mcp-bmkg) [![CI](https://github.com/EzkielynaGroup/mcp-bmkg/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/mcp-bmkg/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fmcp--bmkg-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/mcp-bmkg) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/mcp-bmkg?color=c2410c)](https://www.npmjs.com/package/mcp-bmkg) [![CI](https://github.com/EzkielynaGroup/mcp-bmkg/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/mcp-bmkg/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fmcp--bmkg-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/mcp-bmkg) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
 <!-- /ezk:badges -->
 
 An [MCP](https://modelcontextprotocol.io) server that gives your AI assistant **Indonesian earthquake data and village-level weather forecasts from BMKG open data**. No API key, no account, one file, zero dependencies.
